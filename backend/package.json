@@ -1,0 +1,21 @@
+{
+    "name": "meme-shop-backend",
+    "version": "1.0.0",
+    "description": "Meme Shop API with Swagger",
+    "main": "app.js",
+    "scripts": {
+      "start": "node app.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+      "cors": "^2.8.5",
+      "express": "^4.18.2",
+      "nanoid": "^4.0.0"
+    },
+    "devDependencies": {
+      "swagger-jsdoc": "^6.2.8",
+      "swagger-ui-express": "^4.6.3"
+    }
+  }
