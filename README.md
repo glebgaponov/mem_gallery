@@ -4,8 +4,8 @@
 ![Главный экран](./screenshots/11.png)
 
 ### Возможности создания/удаления мемов
-![Добавить мем](./screenshots/2.png)
-![Удалить мем](./screenshots/3.png)
+![Добавить мем](./screenshots/22.png)
+![Удалить мем](./screenshots/33.png)
 
 ### Бекенд
 ![🌴](./screenshots/44.png)
